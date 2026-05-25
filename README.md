@@ -8,7 +8,7 @@ Portfolio: [willluar.github.io](https://willluar.github.io)
 
 - **[DynamicDifficultyRoguelike](https://github.com/Willluar/DynamicDifficultyRoguelike)** — Final-year project. Turn-based Unity roguelike with telemetry-driven adaptive difficulty, an automated headless simulation harness, A* pathfinding, and a persistence layer.
 - **[One-Click-Maze](https://github.com/Willluar/One-Click-Maze)** — Solo Godot 4 project. Three-phase puzzle game with procedural maze generation and a sliding ice-level movement model.
-- **Island Exploration Sandbox** — First-person Unity sandbox with object pickup, trigger-based teleport, and runtime audio mix swapping.
+- **[Island Exploration Sandbox](https://github.com/Willluar/Island-Sandbox)** — First-person Unity sandbox with object pickup, trigger-based teleport, and runtime audio mix swapping.
 
 ## What I'm working with
 
